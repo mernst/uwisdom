@@ -67,8 +67,12 @@ uv add ty --dev
 
 # If that does not work, install it globally.
 uv tool install ruff
+uv tool install ty
 
-# As of 2025-05-11, this is a very old version.
+# Periodically run:
+uv tool upgrade --all
+
+# As of 2025-05-11, this is a very old version.  Install via `uv` instead.
 # sudo apt -yqq install ruff
 
 ----------------
