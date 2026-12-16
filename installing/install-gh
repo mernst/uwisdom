@@ -18,4 +18,4 @@ rm -f gh
 ln -s ../install/gh_${VER}_linux_amd64/bin/gh
 
 # In a terminal (not under Emacs) run:
-git auth login
+gh auth login
