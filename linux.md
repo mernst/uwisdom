@@ -28,7 +28,7 @@ To upgrade Ubuntu itself:
 sudo apt update
 sudo apt upgrade -qyy
 # For a new installation, edit /etc/update-manager/release-upgrades to set "Prompt=normal"
-sudo do-release-update
+sudo do-release-upgrade
 ```
 
 
