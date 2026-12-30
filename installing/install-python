@@ -29,6 +29,7 @@ Upgrading
 
 # Globally:
 uv self update
+uv python upgrade
 uv tool upgrade --all
 
 # Within a single project that has a `pyproject.toml` file:
