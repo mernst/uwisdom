@@ -67,8 +67,8 @@ Installing an early access JDK on Ubuntu:
 # Obtain URL from https://jdk.java.net/27
 
 cd ~/java
-wget https://download.java.net/java/early_access/jdk27/24/GPL/openjdk-27-ea+24_linux-x64_bin.tar.gz
-tar xzf openjdk-27-ea+24_linux-x64_bin.tar.gz
+wget https://download.java.net/java/GA/jdk27.0.1.1/c3a705caf5044be8aa0b09e62be69b20/4/GPL/openjdk-27.0.1.1_linux-x64_bin.tar.gz
+tar xzf openjdk-27.0.1.1_linux-x64_bin.tar.gz
 ln -s jdk-27 jdk27
 
 ----------------
